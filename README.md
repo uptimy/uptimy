@@ -7,7 +7,7 @@
   </a>
 </p>
 
-<h3 align="center">Uptime, API, cron job and webhook monitoring with status pages, incident management and alert routing.</h3>
+<h3 align="center">Uptime monitoring, cron heartbeats, incidents, on-call, and status pages.</h3>
 
 <p align="center">
   <a href="https://www.upti.my/?utm_source=github&utm_medium=readme&utm_campaign=nav">Website</a> ·
@@ -28,11 +28,11 @@ This is the home of **Uptimy** on GitHub: product releases, live status badges a
 
 ## What Uptimy does
 
-- **[Uptime monitoring](https://www.upti.my/uptime-monitoring?utm_source=github&utm_medium=readme)** for websites and APIs, including SSL, DNS, TCP, gRPC and GraphQL checks from multiple regions
-- **[Cron job & heartbeat monitoring](https://www.upti.my/api-monitoring/cron-jobs?utm_source=github&utm_medium=readme)** for scheduled jobs, backups and workers
-- **[Webhook](https://www.upti.my/webhook-monitoring?utm_source=github&utm_medium=readme)** and **[workflow monitoring](https://www.upti.my/workflow-monitoring?utm_source=github&utm_medium=readme)** with payload and data validation
-- **[Incident management](https://www.upti.my/incident-management?utm_source=github&utm_medium=readme)** and **[alert routing](https://www.upti.my/alert-routing?utm_source=github&utm_medium=readme)** with escalation and deduplication
-- **[Status pages](https://www.upti.my/status-pages?utm_source=github&utm_medium=readme)** that update from your monitors
+- **[Uptime & API monitoring](https://www.upti.my/uptime-monitoring?utm_source=github&utm_medium=readme)** for websites, APIs, SSL, DNS, TCP, gRPC, GraphQL, MCP, and Playwright browser flows from multiple regions
+- **[Cron job & heartbeat monitoring](https://www.upti.my/api-monitoring/cron-jobs?utm_source=github&utm_medium=readme)** for scheduled jobs, backups, and workers
+- **[Job chains](https://www.upti.my/workflow-monitoring?utm_source=github&utm_medium=readme)** and **[webhook monitoring](https://www.upti.my/webhook-monitoring?utm_source=github&utm_medium=readme)** using Heartbeat step pings with order and query or `X-` header assertions
+- **[Incident management](https://www.upti.my/incident-management?utm_source=github&utm_medium=readme)** and **[alert routing & workflows](https://www.upti.my/alert-routing?utm_source=github&utm_medium=readme)** with on-call schedules, escalation delays, AI Handover, and Railway, Render, or Vercel self-healing
+- **[Status pages](https://www.upti.my/status-pages?utm_source=github&utm_medium=readme)** that update automatically from your monitors
 
 ## Is it down? Live status of the services you depend on
 
@@ -77,6 +77,7 @@ Using one of these in production? [Follow it from your Uptimy workspace](https:/
 | **[Uptimy Agent](https://github.com/uptimy/agent)** | Open-source, self-hosted uptime monitoring with a status page. Runs inside your cluster or project and imports Uptime Kuma |
 | **[uptimyctl](https://github.com/uptimy/uptimyctl)** | Uptimy from your terminal: monitors, cron jobs, incidents, status pages, alerts and reports, or a whole workspace as one file |
 | **[MCP server](https://github.com/uptimy/mcp)** | Uptimy in your AI assistant: ask what's down, run incidents and set up monitoring from Claude, ChatGPT or Cursor |
+| **[public-services](https://github.com/uptimy/public-services)** | The checks behind [Is it down?](https://www.upti.my/status?utm_source=github&utm_medium=readme), one JSON file per service |
 | **[feedback](https://github.com/uptimy/feedback)** | Bug reports and feature requests |
 | **[Docs](https://www.upti.my/docs?utm_source=github&utm_medium=readme)** | Guides and reference |
 | **[Status](https://status.upti.my/?utm_source=github&utm_medium=readme)** | Uptimy's own status page |
